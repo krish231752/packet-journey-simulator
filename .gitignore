@@ -1,0 +1,5 @@
+﻿node_modules
+dist
+release
+packet-journey-standalone.html
+.DS_Store
